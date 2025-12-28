@@ -52,7 +52,7 @@ This project teaches you:
 ### 1. Clone and Build
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/rezahazegh/demo-spring-boot-multi-threading.git
 cd demo-spring-boot-multi-threading
 mvn clean install
 ```
